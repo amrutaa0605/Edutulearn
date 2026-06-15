@@ -1,8 +1,8 @@
-# 📚 EduTutorAI - AI Tutor for Quality Education
+# 📚 Edutulearn- AI Tutor for Quality Education
 
 ## 🌍 Supporting UN Sustainable Development Goal 4
 
-**EduTutorAI** is an AI-powered chatbot that helps students in Classes 5-10 get instant, personalized academic help. It explains concepts in simple language, solves doubts, and generates practice quizzes.
+**Edutulearn** is an AI-powered chatbot that helps students in Classes 5-10 get instant, personalized academic help. It explains concepts in simple language, solves doubts, and generates practice quizzes.
 
 ## 🎯 Problem It Solves
 
@@ -35,5 +35,5 @@ Millions of students lack access to personalized tutoring due to large class siz
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/edututor-ai-sdg4.git
-   cd edututor-ai-sdg4
+   git clone https://github.com/yourusername/edutulearn-sdg4.git
+   cd edutulearn-sdg4
